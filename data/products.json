@@ -1,0 +1,174 @@
+{
+  "products": [
+    {
+      "id": "skin1004-tone-brightening-ampoule",
+      "name": "Tone Brightening Capsule Ampoule",
+      "brand": "Skin1004",
+      "category": "Serums & Ampoules",
+      "description": "Made with pure Centella from Madagascar. A powerful brightening ampoule that helps even skin tone and reduce dark spots.",
+      "image": "/images/product-1.png",
+      "sizes": [
+        { "size": "15ml", "price": 200 },
+        { "size": "30ml", "price": 390 },
+        { "size": "50ml", "price": 640 },
+        { "size": "100ml", "price": 1000 }
+      ],
+      "ingredients": ["Centella Asiatica", "Niacinamide", "Alpha Arbutin"],
+      "skinType": ["All Skin Types", "Sensitive Skin"],
+      "benefits": ["Brightening", "Anti-aging", "Soothing"]
+    },
+    {
+      "id": "skin1004-centella-cleansing-oil",
+      "name": "Centella Light Cleansing Oil",
+      "brand": "Skin1004",
+      "category": "Cleansers",
+      "description": "Made with pure Centella from Madagascar. A gentle cleansing oil that removes makeup and impurities without stripping the skin.",
+      "image": "/images/product-2.png",
+      "sizes": [
+        { "size": "15ml", "price": 120 },
+        { "size": "30ml", "price": 230 },
+        { "size": "50ml", "price": 380 },
+        { "size": "200ml", "price": 1100 }
+      ],
+      "ingredients": ["Centella Asiatica", "Sunflower Oil", "Jojoba Oil"],
+      "skinType": ["All Skin Types", "Sensitive Skin"],
+      "benefits": ["Deep Cleansing", "Makeup Removal", "Soothing"]
+    },
+    {
+      "id": "skin1004-centella-ampoule-foam",
+      "name": "Centella Ampoule Foam",
+      "brand": "Skin1004",
+      "category": "Cleansers",
+      "description": "Made with pure Centella from Madagascar. A rich foam cleanser that gently cleanses while providing soothing benefits.",
+      "image": "/images/product-3.png",
+      "sizes": [
+        { "size": "15ml", "price": 140 },
+        { "size": "30ml", "price": 260 },
+        { "size": "50ml", "price": 430 },
+        { "size": "125ml", "price": 800 }
+      ],
+      "ingredients": ["Centella Asiatica", "Coconut-derived Surfactants", "Hyaluronic Acid"],
+      "skinType": ["All Skin Types", "Sensitive Skin"],
+      "benefits": ["Gentle Cleansing", "Hydrating", "Soothing"]
+    },
+    {
+      "id": "skin1004-poremizing-fresh-ampoule",
+      "name": "Poremizing Fresh Ampoule",
+      "brand": "Skin1004",
+      "category": "Serums & Ampoules",
+      "description": "A refreshing ampoule that helps minimize pores and control excess oil for a smoother complexion.",
+      "image": "/images/product-4.png",
+      "sizes": [
+        { "size": "15ml", "price": 220 },
+        { "size": "30ml", "price": 430 },
+        { "size": "50ml", "price": 690 },
+        { "size": "100ml", "price": 1100 }
+      ],
+      "ingredients": ["Niacinamide", "Zinc PCA", "Witch Hazel"],
+      "skinType": ["Oily Skin", "Combination Skin"],
+      "benefits": ["Pore Minimizing", "Oil Control", "Mattifying"]
+    },
+    {
+      "id": "skin1004-tea-trica-bha-foam",
+      "name": "Tea-Trica BHA Foam",
+      "brand": "Skin1004",
+      "category": "Cleansers",
+      "description": "Made with pure Centella from Madagascar. A BHA foam cleanser that gently exfoliates and purifies pores.",
+      "image": "/images/product-5.png",
+      "sizes": [
+        { "size": "15ml", "price": 130 },
+        { "size": "30ml", "price": 250 },
+        { "size": "50ml", "price": 410 },
+        { "size": "125ml", "price": 750 }
+      ],
+      "ingredients": ["Centella Asiatica", "Tea Tree", "BHA (Salicylic Acid)"],
+      "skinType": ["Oily Skin", "Acne-Prone Skin"],
+      "benefits": ["Exfoliating", "Pore Cleansing", "Anti-acne"]
+    },
+    {
+      "id": "skin1004-poremizing-deep-cleansing-foam",
+      "name": "Poremizing Deep Cleansing Foam",
+      "brand": "Skin1004",
+      "category": "Cleansers",
+      "description": "A deep cleansing foam that effectively removes impurities and excess sebum while maintaining skin balance.",
+      "image": "/images/product-6.png",
+      "sizes": [
+        { "size": "15ml", "price": 140 },
+        { "size": "30ml", "price": 260 },
+        { "size": "50ml", "price": 430 },
+        { "size": "125ml", "price": 800 }
+      ],
+      "ingredients": ["Clay", "Charcoal", "Centella Asiatica"],
+      "skinType": ["Oily Skin", "Combination Skin"],
+      "benefits": ["Deep Cleansing", "Pore Purifying", "Oil Control"]
+    },
+    {
+      "id": "dr-althea-345-relief-cream",
+      "name": "345 Relief Cream",
+      "brand": "Dr.Althea",
+      "category": "Moisturizers",
+      "description": "A soothing relief cream that provides intensive care for sensitive and irritated skin.",
+      "image": "/images/product-7.png",
+      "sizes": [
+        { "size": "10ml", "price": 260 },
+        { "size": "15ml", "price": 370 },
+        { "size": "30ml", "price": 730 },
+        { "size": "50ml", "price": 1000 }
+      ],
+      "ingredients": ["Centella Asiatica", "Panthenol", "Allantoin"],
+      "skinType": ["Sensitive Skin", "Irritated Skin"],
+      "benefits": ["Soothing", "Healing", "Anti-inflammatory"]
+    },
+    {
+      "id": "the-ordinary-glycolic-acid-toner",
+      "name": "Glycolic Acid Toner",
+      "brand": "The Ordinary",
+      "category": "Toners",
+      "description": "An exfoliating toner with 7% glycolic acid that helps improve skin texture and radiance.",
+      "image": "/images/product-8.png",
+      "sizes": [
+        { "size": "30ml", "price": 210 },
+        { "size": "50ml", "price": 330 },
+        { "size": "100ml", "price": 590 },
+        { "size": "240ml", "price": 1100 }
+      ],
+      "ingredients": ["Glycolic Acid", "Aloe Vera", "Ginseng"],
+      "skinType": ["Normal Skin", "Oily Skin"],
+      "benefits": ["Exfoliating", "Brightening", "Texture Improving"]
+    },
+    {
+      "id": "skin1004-tone-brightening-cleansing-gel",
+      "name": "Tone Brightening Cleansing Gel Foam",
+      "brand": "Skin1004",
+      "category": "Cleansers",
+      "description": "Made with pure Centella from Madagascar. A brightening gel foam that cleanses while improving skin tone.",
+      "image": "/images/product-9.png",
+      "sizes": [
+        { "size": "15ml", "price": 150 },
+        { "size": "30ml", "price": 280 },
+        { "size": "50ml", "price": 450 },
+        { "size": "125ml", "price": 850 }
+      ],
+      "ingredients": ["Centella Asiatica", "Vitamin C", "Niacinamide"],
+      "skinType": ["All Skin Types", "Dull Skin"],
+      "benefits": ["Brightening", "Gentle Cleansing", "Tone Evening"]
+    },
+    {
+      "id": "skin1004-centella-ampoule",
+      "name": "Centella Ampoule",
+      "brand": "Skin1004",
+      "category": "Serums & Ampoules",
+      "description": "Made with pure Centella from Madagascar. A concentrated ampoule that provides intensive soothing and healing benefits.",
+      "image": "/images/product-10.png",
+      "sizes": [
+        { "size": "15ml", "price": 220 },
+        { "size": "30ml", "price": 430 },
+        { "size": "50ml", "price": 690 },
+        { "size": "100ml", "price": 1100 }
+      ],
+      "ingredients": ["Centella Asiatica Extract", "Madecassoside", "Asiaticoside"],
+      "skinType": ["All Skin Types", "Sensitive Skin"],
+      "benefits": ["Soothing", "Healing", "Anti-inflammatory"]
+    }
+  ]
+}
